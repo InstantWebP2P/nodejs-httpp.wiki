@@ -1,0 +1,26 @@
+Node-httpp is to run HTTP traffic on UDP to bring P2P Web in the world.
+
+API is compatible to HTTP. Just require('httpp') instead of http, when you coding.
+
+The HTTPP to HTTP modules map is like:
+ net -> udt, http -> httpp, tls -> udts, https -> httpps.
+
+A UDT echo server/client example:
+
+echo_srv.js:
+
+ var udt = require('udt');
+ var srv = udt.createServer(function(socket){
+    socket.write('Hello, Client...');
+    socket.pipe(socket);     
+ });
+ srv.listen(51686);
+ console.log('Listening on UDP port 51686');
+
+echo_cln.js
+
+ var udt = require('udt');
+ var cln = udt.connect({port:51686} , function(){
+    console.log('Connect successfully, you can type any char here:\n');
+    process.stdin.pipe(cln);    
+ });
