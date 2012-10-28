@@ -24,3 +24,23 @@ echo_cln.js
     console.log('Connect successfully, you can type any char here:\n');
     process.stdin.pipe(cln);    
  });
+
+HTTPP server/client example:
+
+
+httpp_srv.js
+
+ var httpp = require('httpp');
+ var srv = httpp.createServer(function(req, res){
+   res.end('Hi, just say hi to you over UDP ...\n');
+ });
+ srv.listen(51688);
+ console.log('HTTPP server listing on UDP port 51688');
+
+httpp_cln.js
+
+ var httpp = require('httpp');
+ httpp.get('http://localhost:51688', function(res){
+   console.log(res);
+ });
+
