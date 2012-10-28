@@ -11,19 +11,22 @@ echo_srv.js:
 
  var udt = require('udt');
  var srv = udt.createServer(function(socket){
-    socket.write('Hello, Client...');
     socket.pipe(socket);     
  });
  srv.listen(51686);
  console.log('Listening on UDP port 51686');
 
+
 echo_cln.js
 
  var udt = require('udt');
  var cln = udt.connect({port:51686} , function(){
-    console.log('Connect successfully, you can type any char here:\n');
-    process.stdin.pipe(cln);    
+    console.log('you can type char here, then server send it back:\n');
+    process.stdin.resume();
+    process.stdin.pipe(cln);   
+    cln.pipe(process.stdout); 
  });
+
 
 HTTPP server/client example:
 
