@@ -52,3 +52,7 @@ httpp_cln.js
  });
 ```
 Compile on Raspberry Pi ...
+
+  refer to cross-compile-pi.sh
+
+
