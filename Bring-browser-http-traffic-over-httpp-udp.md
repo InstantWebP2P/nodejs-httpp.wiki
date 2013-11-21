@@ -1,0 +1,9 @@
+1. at Server side
+  
+  setup normal http/https server with connect-httpp middleware, refer to https://github.com/InstantWebP2P/connect-httpp
+
+
+2. at Client side
+
+  install httpp-forward local forward proxy, refer to https://github.com/InstantWebP2P/httpp-forward
+
