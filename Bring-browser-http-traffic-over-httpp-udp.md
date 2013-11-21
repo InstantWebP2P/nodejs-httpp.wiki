@@ -7,3 +7,8 @@
 
   install httpp-forward local forward proxy, refer to https://github.com/InstantWebP2P/httpp-forward
 
+
+3. at Web browser
+
+  point browser's proxy setting to httpp-forward server port
+
