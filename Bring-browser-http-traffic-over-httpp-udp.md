@@ -10,5 +10,5 @@
 
 3. at Web browser
 
-  point browser's proxy setting to httpp-forward server port
+  point browser's http/htpps proxy setting to httpp-forward server port
 
