@@ -1,11 +1,11 @@
-Node-httpp is to run HTTP traffic on UDP to bring P2P Web in the world.
+### node-httpp is the first time to run HTTP traffic over UDP to bring P2P Web in the world
 
-API is compatible to HTTP. Just require('httpp') instead of http, when you coding.
+* API is compatible to HTTP. Just require('httpp') instead of http, when you coding.
 
-The HTTPP to HTTP modules map is like:
- net -> udt, http -> httpp, tls -> udts, https -> httpps.
+* The HTTPP to HTTP modules map is like:
+   net -> udt, http -> httpp, tls -> udts, https -> httpps.
 
-A UDT echo server/client example:
+### UDT echo server/client example:
 
 echo_srv.js:
 ```javascript
@@ -28,7 +28,7 @@ echo_cln.js
  });
 ```
 
-HTTPP server/client example:
+### HTTPP server/client example:
 
 
 httpp_srv.js
