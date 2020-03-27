@@ -1,4 +1,4 @@
-### node-httpp is the first time to run HTTP traffic over UDP n the world
+### node-httpp is the first time to run HTTP traffic over UDP in the world
 
 * API is compatible to HTTP. Just require('httpp') instead of http, when you coding.
 
