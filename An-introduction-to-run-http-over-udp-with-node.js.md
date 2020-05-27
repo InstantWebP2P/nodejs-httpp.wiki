@@ -1,4 +1,4 @@
-### nodejs-httpp is the first time to run HTTP traffic over UDP in the world
+### nodejs-httpp is try to run HTTP traffic over UDP with Node.js
 
 * API is compatible to HTTP. Just require('httpp') instead of http, when you coding.
 
