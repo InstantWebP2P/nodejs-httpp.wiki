@@ -2,7 +2,7 @@
 
 * API is compatible to HTTP. Just require('httpp') instead of http, when you coding.
 
-* The HTTPP to HTTP modules map is like:
+* The HTTPP to HTTP modules mapping is like below:
    net -> udt, http -> httpp, tls -> udts, https -> httpps.
 
 ### UDT echo server/client example:
